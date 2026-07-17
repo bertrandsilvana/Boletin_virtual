@@ -13,7 +13,7 @@ class Alumno {
     if (this.notas.length === 0) return 0;
     
     let sumaTotal = 0;
-    for (let i = 0; i < this.notas.length; i++) { // <-- ¡Acá estaba el error, ya le agregué la 'i'!
+    for (let i = 0; i < this.notas.length; i++) { 
       sumaTotal += this.notas[i].valor;
     }
     
