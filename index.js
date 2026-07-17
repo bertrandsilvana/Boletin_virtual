@@ -9,7 +9,7 @@ const programacion = new Materia("Programación", "Prof. Silvana");
 const proyecto = new Materia("Evaluación de proyecto", "Prof. Silvana");
 
 const alumnoPepe = new Alumno("Pepe", "L-45892");
-const alumnoPepa = new Alumno("Ana", "L-45893");
+const alumnoPepa = new Alumno("Pepa", "L-45893");
 
 
 const notaPepa1 = new Nota(9, 1, programacion);
@@ -36,17 +36,16 @@ alumnoPepe.agregarNota(notaPepe3);
 alumnoPepe.agregarNota(notaPepe4);
 
 
-// BOLETÍN DE ANA
-console.log(`Alumno: ${alumnoAna.nombre} (Legajo: ${alumnoAna.legajo})`);
-console.log(`Promedio General: ${alumnoAna.calcularPromedio()}`);
+// BOLETÍN DE PEPA
+console.log(`Alumno: ${alumnoPepa.nombre} (Legajo: ${alumnoPepa.legajo})`);
+console.log(`Promedio General: ${alumnoPepa.calcularPromedio()}`);
 console.log("\nDetalle del boletín:");
-alumnoAna.notas.forEach(n => {
+alumnoPepa.notas.forEach(n => {
   console.log(`- Nota: ${n.valor} | Trimestre: ${n.trimestre} | Materia: ${n.materia.nombre} (${n.materia.profesor})`);
 });
 
 console.log("\n--------------------------------------------------\n"); 
-
-// --- BOLETÍN DE PEPE ---
+// BOLETÍN DE PEPE
 console.log(`Alumno: ${alumnoPepe.nombre} (Legajo: ${alumnoPepe.legajo})`);
 console.log(`Promedio General: ${alumnoPepe.calcularPromedio()}`);
 console.log("\nDetalle del boletín:");
