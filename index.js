@@ -16,13 +16,9 @@ const notaPepa1 = new Nota(9, 1, programacion);
 const notaPepa2 = new Nota(9, 1, matematica);
 const notaPepa3 = new Nota(10, 1, proyecto);
 
-
 const notaPepe1 = new Nota(10, 1, programacion); 
 const notaPepe2 = new Nota(8, 1, proyecto);
 const notaPepe3 = new Nota(7, 1, matematica);
-
-
-
 
 alumnoPepa.agregarNota(notaPepa1);
 alumnoPepa.agregarNota(notaPepa2);
